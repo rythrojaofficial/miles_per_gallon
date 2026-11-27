@@ -1,5 +1,12 @@
 
 
+let date = document.getElementById('theDate');
+let today = new Date;
+date.valueAsDate = today;
+
+let costcoPreset = document.getElementById('costcoShoreline');
+costcoPreset.checked = true;
+
 let theMiles = document.getElementById('miles-input');
 
 let miles = theMiles.value;
